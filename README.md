@@ -80,16 +80,6 @@ Currently, I'm focusing on expanding my knowledge in **DevOps and Cloud Engineer
 
 ---
 
-### 🚀 Featured Projects
-
-| Project | Description | Technologies |
-|---|---|---|
-| SIPS Greenprosa | Company profile and backoffice application for waste management | Next.js, Leaflet, PM2 |
-| Eira.AI | AI-powered meeting assistant integration and application optimization | React, Vite, GraphQL, Docker |
-| MagangHub Job Finder | Job listing crawler with keyword search and Excel export | Python, Playwright |
-| Stroke Fall Risk Monitoring | IoT-based fall risk monitoring system with mobile application | ESP32, Flutter, Firebase |
-
----
 
 ### 📊 GitHub Statistics
 
